@@ -1,4 +1,4 @@
-# Splat0on_Squids_Sisters_Concert
+# Splat0on1_concert
 
 Watch and listen to the squid sisters in htlm format on chrome! (8Go min of real ram recommanded, not phone compatible)
 

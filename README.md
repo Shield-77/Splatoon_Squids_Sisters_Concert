@@ -2,7 +2,7 @@
 
 Watch and listen to the squid sisters in htlm format on chrome! (8Go min of real ram recommanded, not phone compatible)
 
-You need your wii u copy of splatoon to build the html
+You need your wii u copy of splatoon to build the html, only EUR version ha been tested for now.
 
 All is offline, no wifi required.
 

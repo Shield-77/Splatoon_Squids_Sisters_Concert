@@ -10,5 +10,6 @@ All is work in progress, please be patient.
 
 A builder will be published as soon as possible.
 
+i need to re synch all the mouths animations myself so it will take some time.
 
 **This project has been done with Chatgpt, no codex no claude no gemini, just chatgpt.**

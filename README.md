@@ -6,5 +6,8 @@ You need your wii u copy of splatoon to build the html
 
 All is offline, no wifi required.
 
+all is work in progress, please be patient. 
 
-This project has been done with Chatgpt, no codex no claude no gemini, just chatgpt.
+
+
+**This project has been done with Chatgpt, no codex no claude no gemini, just chatgpt.**

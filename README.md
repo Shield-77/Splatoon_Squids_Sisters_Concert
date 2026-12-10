@@ -1,13 +1,14 @@
 # Splat0on_Squids_Sisters_Concert
 
-Watch and listen to the squid sisters in htlm format on chrome! (8Go min of real ram required, not phone compatible)
+Watch and listen to the squid sisters in htlm format on chrome! (8Go min of real ram recommanded, not phone compatible)
 
 You need your wii u copy of splatoon to build the html
 
 All is offline, no wifi required.
 
-all is work in progress, please be patient. 
+All is work in progress, please be patient. 
 
+A builder will be published as soon as possible.
 
 
 **This project has been done with Chatgpt, no codex no claude no gemini, just chatgpt.**

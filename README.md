@@ -5,3 +5,6 @@ Watch and listen to the squid sisters in htlm format on chrome! (8Go min of real
 You need your wii u copy of splatoon to build the html
 
 All is offline, no wifi required.
+
+
+This project has been done with Chatgpt, no codex no claude no gemini, just chatgpt.
